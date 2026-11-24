@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "dev.priporov"
-version = "1.5.11"
+version = "1.5.12"
 
 repositories {
     mavenCentral()
@@ -19,12 +19,15 @@ dependencies {
     intellijPlatform {
         intellijIdeaCommunity("2025.1")
     }
+
+    // Jackson is no longer exposed to plugins by the platform (2026.3+), so it has to be bundled.
+    implementation("com.fasterxml.jackson.core:jackson-databind:2.17.2")
 }
 
 intellijPlatform {
     pluginConfiguration {
         ideaVersion {
-            sinceBuild = "231"
+            sinceBuild = "251"
             untilBuild = "263.*"
         }
     }

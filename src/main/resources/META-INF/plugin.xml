@@ -58,6 +58,7 @@
     <change-notes>
         <![CDATA[
         <ul>
+            <li>1.5.12: Fixed plugin initialization failure on IntelliJ IDEA 2026.3 (Jackson library is now bundled with the plugin)</li>
             <li>1.5.11: Updated to 263.* version build</li>
             <li>1.5.10: Updated to 262.* version build</li>
             <li>1.5.9: Updated to 261.* version build</li>
